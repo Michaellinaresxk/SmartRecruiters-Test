@@ -80,3 +80,7 @@ npm run test
 
 - [Figma Design](https://www.figma.com/design/V6vjx6d5Nw3WiXT60c8u4F/)
 - [Inter Font](https://fonts.google.com/specimen/Inter)
+
+## Design Decisions
+
+**Gallery Links buttons** are rendered as per the provided Figma design. Their interaction behavior (routing, filtering, external links) was not specified in the requirements. Buttons are implemented, accessible, and ready to be connected to the appropriate action in a real application context.
