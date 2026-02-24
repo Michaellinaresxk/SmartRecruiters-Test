@@ -44,12 +44,12 @@
   }
 
   &__video {
-    // ✅ Móvil: vertical
+    // Móvil
     aspect-ratio: 9 / 16;
     border-radius: 12px;
     overflow: hidden;
 
-    // ✅ Desktop: horizontal
+    // Desktop
     @media (min-width: $breakpoint-md) {
     aspect-ratio: 16 / 9;
    }
